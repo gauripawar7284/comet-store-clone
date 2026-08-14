@@ -1,0 +1,61 @@
+.navbar {
+  width: 100%;
+  background: white;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.nav-container {
+  margin: auto;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-items {
+  display: flex;
+  gap: 50px;
+}
+
+.nav-items a {
+  text-decoration: none;
+  font-family: "Space Grotesk", sans-serif;
+  color: #000;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: 0.3s;
+}
+
+.logo img {
+  height: 30px;
+  width: auto;
+}
+
+.comet-nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.comet-icon-btn {
+  position: relative;
+  background: none;
+  border: none;
+  padding: 4px;
+  color: var(--ink);
+  cursor: pointer;
+  display: flex;
+}
+
+.comet-cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: var(--ink);
+  color: var(--cream);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  padding: 2px 5px;
+  border-radius: 999px;
+}

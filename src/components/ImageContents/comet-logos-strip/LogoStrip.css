@@ -1,0 +1,152 @@
+.appreciated-on {
+  width: 100%;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ---------- Header ---------- */
+
+.appreciated-on__header {
+  background: #ffffff;
+  padding: 40px 24px 32px;
+  text-align: center;
+}
+
+.appreciated-on__eyebrow {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #16161a;
+}
+
+/* ---------- Press strip ---------- */
+
+.appreciated-on__press-strip {
+  background: #f2f2f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 48px;
+  padding: 40px 24px;
+}
+
+.press-logo {
+  color: #17171b;
+  font-size: 29px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.press-logo--serif-tight {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+}
+
+.press-logo--gq {
+  font-family: "Arial Black", Arial, sans-serif;
+  font-weight: 900;
+  font-size: 30px;
+  letter-spacing: -0.02em;
+}
+
+.press-logo--condensed {
+  font-family: "Arial Narrow", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 24px;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+.press-logo--spaced-serif {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: 0.35em;
+  padding-left: 0.35em; /* balance the trailing letter-spacing */
+}
+
+.press-logo--script {
+  font-family: "Brush Script MT", cursive;
+  font-style: italic;
+  font-weight: 700;
+  font-size: 28px;
+}
+
+.press-logo--spaced-thin {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  padding-left: 0.28em;
+}
+
+/* ---------- Yellow banner ---------- */
+
+.appreciated-on__banner {
+  background: #eee61a;
+  padding: 48px 40px 56px;
+}
+
+.banner__icons {
+  display: flex;
+  gap: 22px;
+  margin-bottom: 28px;
+}
+
+.banner__icon {
+  width: 30px;
+  height: 30px;
+  fill: none;
+  stroke: #16161a;
+  stroke-width: 2;
+}
+
+.banner__tagline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+}
+
+.banner__highlight {
+  background: #ff5c7a;
+  color: #16161a;
+  font-weight: 800;
+  font-size: 30px;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  padding: 8px 16px;
+  transform: rotate(-2deg);
+  display: inline-block;
+}
+
+.banner__rest {
+  font-weight: 800;
+  font-size: 30px;
+  text-transform: uppercase;
+  color: #16161a;
+  letter-spacing: 0.01em;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 640px) {
+  .appreciated-on__press-strip {
+    gap: 28px;
+    padding: 28px 16px;
+  }
+
+  .press-logo {
+    font-size: 20px;
+  }
+
+  .appreciated-on__banner {
+    padding: 36px 20px 44px;
+  }
+
+  .banner__highlight,
+  .banner__rest {
+    font-size: 22px;
+  }
+}

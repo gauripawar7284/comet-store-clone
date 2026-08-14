@@ -1,0 +1,212 @@
+/* Testimonial Slider */
+
+.tc-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  box-sizing: border-box;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+
+  /* Graph-paper grid background */
+  background-color: #fafafa;
+  background-image:
+    linear-gradient(to right, #e3e3e8 1px, transparent 1px),
+    linear-gradient(to bottom, #e3e3e8 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.tc-outer {
+  width: 100%;
+  max-width: 1024px;
+}
+
+/* Scroll-snap viewport: native scrolling keeps slide width and
+   scroll position always in sync, at every screen size */
+.tc-viewport {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 2px; /* room so box-shadow isn't clipped */
+
+  /* hide scrollbar cross-browser */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.tc-viewport::-webkit-scrollbar {
+  display: none;
+}
+
+.tc-slide {
+  flex: 0 0 96%;
+  scroll-snap-align: start;
+  border: 2px solid #38479e;
+  background: #fff;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: row;
+  box-sizing: border-box;
+}
+
+.tc-image {
+  width: 50%;
+  height: 520px;
+  flex-shrink: 0;
+}
+
+.tc-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tc-content {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 48px 40px;
+  box-sizing: border-box;
+}
+
+.tc-stars {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 24px;
+}
+
+.tc-stars svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.tc-title {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  margin: 0 0 24px;
+}
+
+.tc-quote {
+  color: #444;
+  line-height: 1.6;
+  max-width: 420px;
+  margin: 0 0 32px;
+}
+
+.tc-author {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+
+.tc-author svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.tc-controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.tc-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background: #f3f3f3;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease;
+  flex-shrink: 0;
+}
+
+.tc-btn:hover {
+  background: #e5e5e5;
+}
+
+.tc-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.tc-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.tc-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #d8d8de;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition:
+    background 0.15s ease,
+    transform 0.15s ease;
+  flex-shrink: 0;
+}
+
+.tc-dot.is-active {
+  background: #111;
+  transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tc-slide {
+    flex-direction: column;
+  }
+
+  .tc-image,
+  .tc-content {
+    width: 100%;
+  }
+
+  .tc-image {
+    height: 280px;
+  }
+
+  .tc-content {
+    padding: 32px 24px;
+  }
+
+  .tc-title {
+    font-size: 22px;
+  }
+
+  .tc-wrapper {
+    padding: 24px 16px;
+    background-size: 28px 28px;
+  }
+
+  .tc-viewport {
+    gap: 16px;
+  }
+}

@@ -1,0 +1,263 @@
+.ff-root {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #12151b;
+  background: #ffffff;
+}
+
+/* ---------- Promo banner ---------- */
+
+.ff-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 130px;
+  overflow: hidden;
+  background-color: #04060f;
+  background-image:
+    radial-gradient(
+      1px 1px at 20% 30%,
+      rgba(255, 255, 255, 0.6) 50%,
+      transparent 100%
+    ),
+    radial-gradient(
+      1px 1px at 60% 70%,
+      rgba(255, 255, 255, 0.5) 50%,
+      transparent 100%
+    ),
+    radial-gradient(
+      1px 1px at 80% 20%,
+      rgba(255, 255, 255, 0.4) 50%,
+      transparent 100%
+    ),
+    linear-gradient(180deg, #050814 0%, #0c1024 60%, #1a1030 100%);
+  background-size:
+    200px 200px,
+    250px 250px,
+    180px 180px,
+    cover;
+}
+
+.ff-banner-shoe {
+  position: relative;
+  height: 100%;
+  width: 220px;
+  object-fit: contain;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.ff-banner-shoe-left {
+  transform: scaleX(-1);
+}
+
+.ff-banner-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 0 24px;
+}
+
+.ff-banner-line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 0 6px;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.ff-banner-missed {
+  color: #ffffff;
+}
+
+.ff-banner-drop {
+  color: #ff6a3d;
+}
+
+.ff-sold-out {
+  background: #ffffff;
+  color: #d63a1f;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  padding: 3px 8px;
+  border-radius: 3px;
+  transform: rotate(-4deg);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.ff-banner-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  border: 1.5px solid #ffffff;
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+  margin-left: 4px;
+}
+
+.ff-banner-sub {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* ---------- Product grid ---------- */
+
+.ff-grid-wrap {
+  position: relative;
+}
+
+.ff-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.ff-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  background: #f4f4f4;
+  border-right: 1px solid #e2e2e2;
+  padding: 0 0 20px;
+}
+
+.ff-card:nth-child(3) {
+  background: #ffffff; /* matches the lighter card in the reference shot */
+}
+
+.ff-card:last-child {
+  border-right: none;
+}
+
+.ff-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 2;
+  background: #12151b;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 6px 12px;
+}
+
+.ff-card-image-wrap {
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  min-width: 0;
+}
+
+.ff-card-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.ff-card-info {
+  padding: 0 24px;
+}
+
+.ff-card-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ff-card-name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.ff-card-price {
+  font-size: 15px;
+  font-weight: 600;
+  color: #12151b;
+  white-space: nowrap;
+}
+
+.ff-card-category {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #8a8a8a;
+}
+
+.ff-grid-next {
+  position: absolute;
+  right: 8px;
+  top: 46%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #12151b;
+  cursor: pointer;
+  z-index: 3;
+}
+
+.ff-grid-next:hover {
+  background: #ffffff;
+}
+
+@media (max-width: 900px) {
+  .ff-banner {
+    height: 100px;
+  }
+  .ff-banner-shoe {
+    width: 120px;
+  }
+  .ff-banner-line {
+    font-size: 16px;
+    gap: 6px;
+  }
+  .ff-banner-sub {
+    font-size: 11px;
+  }
+
+  .ff-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ff-card:nth-child(2n) {
+    border-right: none;
+  }
+}
+
+@media (max-width: 500px) {
+  .ff-grid {
+    grid-template-columns: 1fr;
+  }
+  .ff-card {
+    border-right: none;
+    border-bottom: 1px solid #e2e2e2;
+  }
+}

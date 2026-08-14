@@ -1,0 +1,88 @@
+.cs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  width: 100%;
+}
+
+.cs-tile {
+  position: relative;
+  display: block;
+  height: 460px;
+  overflow: hidden;
+  text-decoration: none;
+  background-color: #1a1006; /* shows briefly while the image loads */
+}
+
+.cs-tile-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  z-index: 0;
+}
+.cs-tile-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.55) 0%,
+    rgba(0, 0, 0, 0) 22%,
+    rgba(0, 0, 0, 0) 70%,
+    rgba(0, 0, 0, 0.45) 100%
+  );
+}
+
+.cs-tile-title {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  margin: 0;
+  text-align: center;
+  color: #ffffff;
+  font-size: 44px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.cs-tile-shop {
+  position: absolute;
+  bottom: 28px;
+  right: 32px;
+  z-index: 2;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.cs-tile:hover .cs-tile-image {
+  transform: scale(1.03);
+  transition: transform 0.4s ease;
+}
+
+@media (max-width: 900px) {
+  .cs-grid {
+    grid-template-columns: 1fr;
+  }
+  .cs-tile {
+    height: 480px;
+  }
+  .cs-tile-title {
+    font-size: 30px;
+    top: 24px;
+  }
+  .cs-tile-shop {
+    bottom: 20px;
+    right: 20px;
+  }
+}
