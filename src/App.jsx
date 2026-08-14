@@ -12,7 +12,7 @@ import Vault from "./components/products/Vault";
 function App() {
   return (
     <>
-      <BrowserRouter>
+      <BrowserRouter basename="/comet-store-clone">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/men" element={<Men />} />
